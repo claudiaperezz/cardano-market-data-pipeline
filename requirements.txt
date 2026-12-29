@@ -1,0 +1,9 @@
+boto3
+kafka-python
+matplotlib
+pandas
+pyarrow
+pyspark
+python-binance
+python-dotenv
+pytest

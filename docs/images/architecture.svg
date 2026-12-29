@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" font-family="Helvetica, Arial, sans-serif" role="img" aria-label="Batch path: TradingView, bronze, silver and gold layers in S3, Athena and QuickSight. Streaming path: Binance, Kafka, Spark, Kafka, Timestream and Grafana.">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5 0 10z" fill="#0b4f8a"/></marker></defs>
+<rect width="1200" height="620" fill="#fff"/>
+<g><rect x="20" y="20" width="1160" height="290" rx="14" fill="#eef5fb"/><text x="44" y="56" font-size="22" font-weight="700" fill="#062a4d">Batch: daily candles, 2022 to 2025</text>
+<rect x="268" y="84" width="600" height="130" rx="12" fill="#fff" stroke="#0b4f8a" stroke-width="1.5" stroke-dasharray="6 5"/><text x="284" y="108" font-size="15" fill="#0b4f8a">Amazon S3 data lake</text></g>
+<g><rect x="20" y="330" width="1160" height="270" rx="14" fill="#fdf1ef"/><text x="44" y="366" font-size="22" font-weight="700" fill="#5c0a11">Streaming: one-minute candles, live</text></g>
+<g font-size="17" text-anchor="middle" fill="#10131a">
+<g fill="#fff" stroke="#0b4f8a" stroke-width="2"><rect x="44" y="122" width="160" height="76" rx="10"/><rect x="980" y="122" width="176" height="76" rx="10"/><rect x="352" y="236" width="432" height="54" rx="10"/></g>
+<rect x="286" y="122" width="150" height="76" rx="10" fill="#e9c9a8"/><rect x="494" y="122" width="150" height="76" rx="10" fill="#d5dde6"/><rect x="702" y="122" width="150" height="76" rx="10" fill="#f3d98b"/>
+<text x="124" y="155" font-weight="700">TradingView</text><text x="124" y="179" font-size="14">Python + pandas</text>
+<text x="361" y="155" font-weight="700">Bronze</text><text x="361" y="179" font-size="14">CSV by year/month</text>
+<text x="569" y="155" font-weight="700">Silver</text><text x="569" y="179" font-size="14">Typed Parquet</text>
+<text x="777" y="155" font-weight="700">Gold</text><text x="777" y="179" font-size="14">+ indicators</text>
+<text x="1068" y="155" font-weight="700">QuickSight</text><text x="1068" y="179" font-size="14">Dashboards</text>
+<text x="568" y="269">Glue crawlers and Data Catalog, SQL in Athena</text>
+<text x="465" y="142" font-size="13" fill="#0b4f8a">Glue</text><text x="673" y="142" font-size="13" fill="#0b4f8a">Glue</text></g>
+<g stroke="#0b4f8a" stroke-width="2.5" fill="none" marker-end="url(#a)"><path d="M206 160H282"/><path d="M438 160H490"/><path d="M646 160H698"/><path d="M854 160H976"/><path d="M361 200V232"/><path d="M569 200V232"/><path d="M777 200V232"/></g>
+<g font-size="17" text-anchor="middle" fill="#10131a">
+<g fill="#fff" stroke="#c1121f" stroke-width="2"><rect x="44" y="404" width="160" height="76" rx="10"/><rect x="494" y="500" width="214" height="76" rx="10"/><rect x="788" y="404" width="150" height="76" rx="10"/><rect x="1006" y="404" width="150" height="76" rx="10"/></g>
+<rect x="286" y="404" width="422" height="76" rx="10" fill="#231f20"/>
+<text x="124" y="437" font-weight="700">Binance</text><text x="124" y="461" font-size="14">WebSocket</text>
+<text x="497" y="433" font-weight="700" fill="#fff">Apache Kafka</text><text x="390" y="461" font-size="14" fill="#fff">imat3b-ADA</text><text x="601" y="461" font-size="14" fill="#fff">imat3b-ADA-VWAP</text>
+<text x="601" y="533" font-weight="700">Spark Streaming</text><text x="601" y="557" font-size="14">VWAP, 5-minute windows</text>
+<text x="863" y="437" font-weight="700">Timestream</text><text x="863" y="461" font-size="14">close and VWAP</text>
+<text x="1081" y="437" font-weight="700">Grafana</text><text x="1081" y="461" font-size="14">Live panel</text></g>
+<g stroke="#0b4f8a" stroke-width="2.5" fill="none" marker-end="url(#a)"><path d="M206 442H282"/><path d="M390 482V538H490"/><path d="M601 498V484"/><path d="M710 442H784"/><path d="M940 442H1002"/></g>
+</svg>
